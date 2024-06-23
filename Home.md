@@ -2,4 +2,4 @@
 Hello
 
 *title
-* * subpoint
+  * subpoint
